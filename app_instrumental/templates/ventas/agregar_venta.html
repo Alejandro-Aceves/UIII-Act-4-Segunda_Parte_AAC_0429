@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Agregar Venta</h3>
+<form method="post">
+  {% csrf_token %}
+  <div class="mb-3"><label>Fecha venta</label><input class="form-control" type="date" name="fecha_venta"></div>
+  <div class="mb-3"><label>Total venta</label><input class="form-control" type="number" step="0.01" name="total_venta"></div>
+  <div class="mb-3"><label>IVA aplicado (%)</label><input class="form-control" type="number" step="0.01" name="iva_aplicado"></div>
+  <div class="mb-3"><label>Número transacción</label><input class="form-control" name="numero_transaccion"></div>
+  <div class="mb-3"><label>Nombre vendedor</label><input class="form-control" name="nombre_vendedor"></div>
+  <div class="mb-3"><label>Registro caja</label><input class="form-control" name="registro_caja"></div>
+  <button class="btn btn-primary" type="submit">Guardar venta</button>
+</form>
+{% endblock %}

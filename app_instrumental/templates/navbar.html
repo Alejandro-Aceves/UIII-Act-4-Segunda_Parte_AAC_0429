@@ -1,0 +1,44 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="{% url 'inicio_instrumental' %}">Instrumental</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="{% url 'inicio_instrumental' %}">Inicio</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="instrumentosDropdown" role="button" data-bs-toggle="dropdown">Instrumentos</a>
+          <ul class="dropdown-menu" aria-labelledby="instrumentosDropdown">
+            <li><a class="dropdown-item" href="{% url 'agregar_instrumento' %}">Agregar instrumento</a></li>
+            <li><a class="dropdown-item" href="{% url 'ver_instrumento' %}">Ver instrumentos</a></li>
+            <li><a class="dropdown-item" href="{% url 'agregar_instrumento' %}">Actualizar instrumento</a></li>
+            <li><a class="dropdown-item" href="{% url 'agregar_instrumento' %}">Borrar instrumento</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="ventasDropdown" role="button" data-bs-toggle="dropdown">Ventas</a>
+          <ul class="dropdown-menu" aria-labelledby="ventasDropdown">
+            <li><a class="dropdown-item" href="{% url 'agregar_venta' %}">Agregar venta</a></li>
+            <li><a class="dropdown-item" href="{% url 'ver_venta' %}">Ver ventas</a></li>
+            <li><a class="dropdown-item" href="{% url 'actualizar_venta' 1 %}">Actualizar venta</a></li>
+            <li><a class="dropdown-item" href="{% url 'borrar_venta' 1 %}">Borrar venta</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="ventasDropdown" role="button" data-bs-toggle="dropdown">Detalle Venta</a>
+          <ul class="dropdown-menu" aria-labelledby="ventasDropdown">
+            <li><a class="dropdown-item">Agregar Detalle Venta</a></li>
+            <li><a class="dropdown-item">Ver Detalle Venta</a></li>
+            <li><a class="dropdown-item">Actualizar Detalle Venta</a></li>
+            <li><a class="dropdown-item">Borrar Detalle Venta</a></li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>

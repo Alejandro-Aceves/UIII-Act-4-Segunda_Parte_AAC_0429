@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Borrar Venta</h3>
+<p>¿Deseas eliminar la venta <strong>{{ venta.id_venta }}</strong> del {{ venta.fecha_venta }}?</p>
+<form method="post">
+  {% csrf_token %}
+  <button class="btn btn-danger" type="submit">Eliminar</button>
+  <a href="{% url 'ver_venta' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}
